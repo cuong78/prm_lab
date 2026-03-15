@@ -1,0 +1,19 @@
+# Android / Gradle
+*.iml
+**/.gradle/
+**/build/
+**/.cxx/
+**/.externalNativeBuild/
+**/.kotlin/
+**/captures/
+**/local.properties
+
+# Android Studio / IntelliJ
+**/.idea/
+.DS_Store
+
+# Local temp folders created while extracting lab docs
+**/.tmp_*/
+
+# Local Gradle cache used inside this workspace
+**/.gradle-user-home/
